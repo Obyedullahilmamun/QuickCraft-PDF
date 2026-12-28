@@ -34,6 +34,8 @@ QuickMatrix is a fast, browser-based QR code generator built with React and Vite
 git clone https://github.com/Obyedullahilmamun/QuickMatrix-QR.git
 cd QuickMatrix-QR
 npm install
+```
 
 ### Run Locally
+
 npm run dev
