@@ -1,16 +1,39 @@
-# React + Vite
+# QuickMatrix - QR Code Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+QuickMatrix is a fast, browser-based QR code generator built with React and Vite. Create custom QR codes, add a logo, choose its position, customize colors, and download the result as a high-quality PNG.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Generate QR codes from URLs or text
+- Add built-in or custom logos
+- Place logos at the center, top-left, top-right, or bottom-left
+- Customize QR and background colors
+- Choose from ready-made color presets
+- Download generated QR codes as PNG files
+- Save uploaded logos in the browser
+- Responsive and mobile-friendly interface
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- qrcode.react
+- JavaScript
+- CSS
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js 18 or newer
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/Obyedullahilmamun/QuickMatrix-QR.git
+cd QuickMatrix-QR
+npm install
+
+### Run Locally
+npm run dev
