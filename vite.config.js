@@ -4,6 +4,5 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/QuickMatrix-QR/',
   plugins: [react(), tailwindcss()],
 })
