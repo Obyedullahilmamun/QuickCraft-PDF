@@ -1,23 +1,26 @@
-# QuickMatrix - QR Code Generator
+# QuickCraft - Free PDF Splitter & Extractor
 
-QuickMatrix is a fast, browser-based QR code generator built with React and Vite. Create custom QR codes, add a logo, choose its position, customize colors, and download the result as a high-quality PNG.
+QuickCraft is a fast, browser-based PDF tool built with React and Vite. Split a PDF into custom page ranges, extract selected pages, cut it into equal parts, or break it up by file size - then download the result as a ZIP.
+
+Everything runs locally in your browser: no uploads, no sign-up.
 
 ## Features
 
-- Generate QR codes from URLs or text
-- Add built-in or custom logos
-- Place logos at the center, top-left, top-right, or bottom-left
-- Customize QR and background colors
-- Choose from ready-made color presets
-- Download generated QR codes as PNG files
-- Save uploaded logos in the browser
+- Split a PDF by custom page ranges (`1, 3-5, 8`)
+- Extract selected pages, optionally merged into one PDF
+- Split into a fixed number of equal parts
+- Split by target file size (MB / KB)
+- ZIP export for multiple output files
+- Page preview with zoom and page navigation
 - Responsive and mobile-friendly interface
 
 ## Technologies
 
 - React
 - Vite
-- qrcode.react
+- react-router-dom
+- pdf-lib
+- react-pdf
 - JavaScript
 - CSS
 
@@ -31,11 +34,19 @@ QuickMatrix is a fast, browser-based QR code generator built with React and Vite
 ### Installation
 
 ```bash
-git clone https://github.com/Obyedullahilmamun/QuickMatrix-QR.git
-cd QuickMatrix-QR
+git clone <your-repository-url>
+cd quickcraft
 npm install
 ```
 
 ### Run Locally
 
+```bash
 npm run dev
+```
+
+### Production Build
+
+```bash
+npm run build
+```
